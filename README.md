@@ -1,0 +1,2 @@
+# SpotifyBlocker
+Spotify Ad Blocker
