@@ -3,7 +3,8 @@
 To Use Spotify Blocker You Need To Download The Zip File Glitched Blocker And Extract It,
 Then Launch The Exe File "Glitched Blocker" This Will Open A Ui That Will Let You Control What Glitched Blocker Does.
 
-# ____________________________________________________________________________
+# Features
+__________
 
 # Relaunch Timer
 
